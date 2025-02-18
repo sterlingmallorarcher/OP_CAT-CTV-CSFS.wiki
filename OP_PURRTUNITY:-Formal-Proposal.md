@@ -1,4 +1,4 @@
-# **Operation Meow Mix**
+# **OP_PURRTUNITY**
 
 **Formal Activation Plan for OP_CAT + CTV + CSFS**
 
