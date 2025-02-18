@@ -7,6 +7,9 @@
 ## Introduction
 Before diving into the specifics of this activation plan, it is important to acknowledge the broad range of perspectives within the Bitcoin community regarding scripting advancements. While most agree that improvements are necessary, the path forward remains contentious, with differing views on scope, security, and implementation. Reaching consensus will likely require compromise—ensuring that no single group gets everything they want, but that the network benefits from meaningful progress. As the saying goes, a good negotiation should leave everyone somewhat happy and somewhat disappointed, and that is the approach we take here.
 
+This document presents a structured activation plan for a Bitcoin soft fork incorporating CTV (CheckTemplateVerify), CSFS (CheckSigFromStack), and OP_CAT (Concatenation Operator) along with additional elliptic curve and arithmetic operations. The plan is designed to balance technical feasibility, miner coordination, ecosystem adoption, and community engagement to maximize the likelihood of successful activation.
+
+
 ## 1. Objectives of the Upgrade
 
 The activation plan aims to:
